@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/bhushanphirke/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/bhushanphirke/LeetCode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/bhushanphirke/LeetCode/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/bhushanphirke/LeetCode/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/bhushanphirke/LeetCode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/bhushanphirke/LeetCode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/bhushanphirke/LeetCode/tree/master/0053-maximum-subarray) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/bhushanphirke/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/bhushanphirke/LeetCode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/bhushanphirke/LeetCode/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/bhushanphirke/LeetCode/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/bhushanphirke/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/bhushanphirke/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/bhushanphirke/LeetCode/tree/master/0139-word-break) |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/bhushanphirke/LeetCode/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/bhushanphirke/LeetCode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/bhushanphirke/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/bhushanphirke/LeetCode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/bhushanphirke/LeetCode/tree/master/0073-set-matrix-zeroes) |
@@ -372,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/bhushanphirke/LeetCode/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/bhushanphirke/LeetCode/tree/master/0046-permutations) |
 | [0301-remove-invalid-parentheses](https://github.com/bhushanphirke/LeetCode/tree/master/0301-remove-invalid-parentheses) |
 ## Binary Indexed Tree
@@ -487,4 +491,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/bhushanphirke/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/bhushanphirke/LeetCode/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/bhushanphirke/LeetCode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
